@@ -550,5 +550,28 @@
       "slovensko_domy_under_215k": 6314,
       "slovensko_domy_over_215k": 6996
     }
+  },
+  {
+    "date": "20.12.2026",
+    "metrics": {
+      "kosicky_kraj_byty": 1778,
+      "kosicky_kraj_domy": 1180,
+      "kosice_byty": 1137,
+      "kosice_domy": 186,
+      "presovsky_kraj_byty": 1406,
+      "presovsky_kraj_domy": 1020,
+      "bratislava_byty": 4008,
+      "bratislava_domy": 616,
+      "slovensko_byty": 16729,
+      "slovensko_domy": 14587,
+      "kosice_byty_under_215k": 605,
+      "kosice_byty_over_215k": 503,
+      "bratislava_byty_under_300k": 2206,
+      "bratislava_byty_over_300k": 1569,
+      "slovensko_byty_under_215k": 9428,
+      "slovensko_byty_over_215k": 6060,
+      "slovensko_domy_under_215k": 6281,
+      "slovensko_domy_over_215k": 6930
+    }
   }
 ]
